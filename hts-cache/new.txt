@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+14:40:47	1251/1251	---M--	404	error ('Not%20Found')	text/html	date:Mon,%2005%20Jan%202026%2008:40:46%20GMT	https://taxi.yakubali.com/robots.txt		(from )
+14:40:49	175024/175024	---MCZ	200	added ('OK')	text/html	date:Mon,%2005%20Jan%202026%2008:40:47%20GMT	https://taxi.yakubali.com/wp/	G:/project/Taxi%20cabe/taxi.yakubali.com/wp/index.html	(from )
